@@ -16,6 +16,8 @@
 
 [المستودع: khazna-demo](https://github.com/Titoelmasry/khazna-demo)
 
+[نسخة الويب التجريبية: khazna-flutter-demo](https://titoelmasry.github.io/khazna-flutter-demo/)
+
 ## عن هذه الحسابات
 
 كل اللي هنا نسخ تجريبية ببيانات وهمية للتجربة، والكود المصدري غير منشور. للاستفسار عن البرامج أو شرائها:
@@ -34,5 +36,6 @@ I build Arabic-first, offline management systems for tutoring centers and small 
 
 - **Fekra Center** — tutoring-center management: students, groups, QR attendance, payments and balances, teacher shares, expenses and profit, PDF/Excel reports, WhatsApp/SMS messages to parents. Desktop + offline Android.
 - **Khazna** — Android app for stamp custody, receipts and monthly statistics, with encrypted backups.
+  [Browser demo: khazna-flutter-demo](https://titoelmasry.github.io/khazna-flutter-demo/)
 
 The repositories here hold demo builds with fake sample data only. Source code is not published. Contact: romeofaris@gmail.com
